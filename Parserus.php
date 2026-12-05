@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @copyright  Copyright (c) 2016-2024 Visman. All rights reserved.
+ * @copyright  Copyright (c) 2016-2026 Visman. All rights reserved.
  * @author     Visman <mio.visman@yandex.ru>
  * @link       https://github.com/MioVisman/Parserus
  * @license    https://opensource.org/licenses/MIT The MIT License (MIT)
@@ -1083,7 +1083,7 @@ class Parserus
 
         switch (
             2 * (end($this->data[$pid]['children']) === $id)
-            + ($this->data[$pid]['children'][0] === $id)
+            + (reset($this->data[$pid]['children']) === $id)
         ) {
             case 1:
                 $text = $this->e(preg_replace('%^\x20*\n%', '', $this->data[$id]['text']));
